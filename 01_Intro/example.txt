@@ -1,4 +1,0 @@
-hello 1
-hello3
-hello6
-hello only
