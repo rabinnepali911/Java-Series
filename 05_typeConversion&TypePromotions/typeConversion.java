@@ -33,6 +33,15 @@ public static void main(String[] args)
     int num2 ;
     num2 = (int) d;
     System.out.println(num2);
+
+
+
+    // Automatic type promotions 
+    byte b1 = 50; 
+    // b1 = b1*2; this cause an error becuase b *2  i.e 100 is automatically promoted into int variable as we know it's narrow conversion so we need to perform it manually.z 
+    b1 = (byte) (b1 *2);
+    System.out.println("example of automatic type promotion :" + b1);
+
 }
 
 }
