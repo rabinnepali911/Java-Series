@@ -12,7 +12,7 @@ public static void main(String[] args)
     b = (byte) i;
     System.out.println(b);
 
-    // output will be 44 because only 8 bits can be stored in byte. other mcb bits will be discard simultanusly.
+    // output will be (after truncate) 44  because only 8 bits can be stored in byte. other mcb bits will be discard simultanusly.
 }
 
 }
