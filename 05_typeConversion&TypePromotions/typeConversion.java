@@ -13,6 +13,26 @@ public static void main(String[] args)
     System.out.println(b);
 
     // output will be (after truncate) 44  because only 8 bits can be stored in byte. other mcb bits will be discard simultanusly.
+
+    char c ='a';
+    int alpha;
+    alpha = c;
+    System.out.println(alpha);
+
+    // output : 97 how? because c holds the numeric value equvalent to a in unicode. that is what stored in the alpha and displayed. 
+
+    // truncating conversion.
+    float f = 8.125f;
+    int num;
+    num = (int) f;
+    System.out.println(num);
+
+    //output = 8 . decimal part is truncated.
+
+    double d = 11.125;
+    int num2 ;
+    num2 = (int) d;
+    System.out.println(num2);
 }
 
 }
