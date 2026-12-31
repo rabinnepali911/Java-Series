@@ -73,26 +73,26 @@ public class jumps {
 
         // labels here we can put label like outer , innter and use it with break to direclty get out of the outer loop instead of just one.
 
-        outer: for(int i =1;i<=5;i++){
-           inner: for(int j = 1; j <=i ; j++)
-            {
-                System.out.print("*");
-                if(j==2){
-                    break outer;
-                }
-            }
+        // outer: for(int i =1;i<=5;i++){
+        //    inner: for(int j = 1; j <=i ; j++)
+        //     {
+        //         System.out.print("*");
+        //         if(j==2){
+        //             break outer;
+        //         }
+        //     }
             System.out.println("");
         }
-         outer: for(int i =1;i<=5;i++){
-           inner: for(int j = 1; j <=i ; j++)
-            {
-                System.out.print("*");
-                if(j==2){
-                    continue outer;
-                }
-            }
-            System.out.println("");
-        }
+        //  outer: for(int i =1;i<=5;i++){
+        //    inner: for(int j = 1; j <=i ; j++)
+        //     {
+        //         System.out.print("*");
+        //         if(j==2){
+        //             continue outer;
+        //         }
+        //     }
+        //     System.out.println("");
+        // }
 
 
         // code block with lable and without label
@@ -102,11 +102,12 @@ public class jumps {
             // code
         }
 
-        first: {
-            second: {
-                System.out.println("hello world.");
-            }
-        }
+        // first: {
+        //     second: {
+        //         System.out.println("hello world.");
+        //     }
+        // }
 
     } 
-}
+// 
+// }
