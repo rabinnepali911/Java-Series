@@ -61,6 +61,17 @@ public class array {
          // this will throw the index out of bound exception because array index 4 doesn't exist in examRollNo .
         //  System.out.println(examRollNo[4]);
 
+        // other way to declare array 
+
+        int num[] = new int[3]; 
+        //this is also the valid method of declaring array.
+        num[0] = 121;
+        System.out.println(num[0]);
+
+
+        int num1[] = {11 , 22 , 33 }; 
+        System.out.println(num1[1]);
+
      
        
         
